@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0127/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0127/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 上清高上玉真眾道綜監寶諱
+  date: '2015-08-28 23:49:44.061153'
+  source:
+    repository: kanripo
+    path: KR5b0127
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0127_000-ZTDZ.yaml, hash: 'sha256:6ec178e4127a895e4be1cb0ae94e2aba44cbff750837ef886354e7678973bf39'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0127_000-ZTDZ.markers.yaml, hash: 'sha256:145e9aa7ec8e3787948ea23e1b304cc3a12abcc3722a920abea33237c0aab62f'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0127_SJB_000-060748c
+    span:
+    - body
+    - 0
+    - 552
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:b1653f3f9d016b5d6301a15ed996847250155095f209e00e04ec9ab122dc4d6c
